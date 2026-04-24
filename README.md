@@ -1,16 +1,21 @@
-## Hi there 👋
+# 👋 你好，我是雪乃 Yukino
 
-<!--
-**xc41412-lgtm/xc41412-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> 「城市不只是居住地，是一場關於浪漫的長期提案。」
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ✨ 關於我的數位實驗室
+這裡是我紀錄都會生活提案與數位行銷美學的空間。
+
+* 🏙️ **都會提案**：挖掘台灣各地城市角落隱藏的驚喜與精緻體驗。
+* 🛡️ **避坑指南**：提供最實質的在地建議，讓你的城市探索更有質感。
+- 🎨 **視覺風格**：將簡約美學融入數位行銷，打造專屬的品牌記憶。
+
+---
+
+### 🔗 聯絡與追蹤
+如果你也追求生活中的極致細節，歡迎透過以下管道與我交流。
+
+- 🌐 **官方網站:** [Gleezy Space](https://gleezy.net/dic2)
+- 📢 **Telegram:** [即時更新](https://t.me/dicx22)
+- ✉️ **Email:** xc41412@gmail.com
